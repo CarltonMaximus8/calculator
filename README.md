@@ -12,7 +12,7 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 4. Use CSS to arrange and style the calculator buttons and display.
 5. Write JavaScript functions to handle button clicks.
 6. Store the entered numbers and operators in the calculator display.
-7. Use JavaScript to evaluate the arithmetic expression.
+7. Use JavaScript to evaluate the arithmetic expressiona.
 8. Display the calculated result on the calculator screen.
 9. Provide a clear button to reset the calculator.
 10. Test the calculator with different arithmetic operations.
