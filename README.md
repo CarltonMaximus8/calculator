@@ -84,7 +84,8 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 
 
 ## OUTPUT:
-![alt text](<Screenshot 2026-12-04 215114.png>)
+<img width="897" height="485" alt="image" src="https://github.com/user-attachments/assets/d7abcd7c-2679-432d-804c-6b677d97d861" />
+
 
 
 ## RESULT
